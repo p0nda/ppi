@@ -1,0 +1,152 @@
+O60664 (PLIN3): Structural component of lipid droplets, required for their formation & maintenance — Yes :contentReference[oaicite:0]{index=0}  
+Q99541 (PLIN2): Structural component of lipid droplets, required for their formation & maintenance — Yes :contentReference[oaicite:1]{index=1}  
+Q9NP72 (RAB18): Small GTPase required for localization of ZFYVE1 to lipid droplets & ER‑LD contacts — Yes :contentReference[oaicite:2]{index=2}  
+Q8NBQ5 (HSD17B11): Estradiol 17‑beta‑dehydrogenase with an ER/lipid‑droplet targeting sequence — Yes :contentReference[oaicite:3]{index=3}  
+P62987 (UBA52): Ubiquitin‑ribosomal fusion protein; no evidence for lipid droplet localization — No :contentReference[oaicite:4]{index=4}  
+Q96AD5 (PNPLA2): Adipose triglyceride lipase, catalyses triglyceride hydrolysis on lipid droplets — Yes  
+P00387 (CYB5R3): Cytochrome b5 reductase 3, not clearly annotated as lipid droplet‑associated — No  
+P62820 (RAB1A): Small GTPase involved in ER‑Golgi trafficking, not clearly annotated for lipid droplets — No  
+P51149 (RAB7A): Small GTPase for late endosome/lysosome trafficking, not clearly lipid droplet‑associated — No  
+O95573 (ACSL3): Acyl‑CoA synthetase recruited early to lipid droplet formation sites — Yes  
+P61019 (RAB2A): Small GTPase in Golgi trafficking, no clear lipid droplet annotation — No  
+Q9BZG1 (RAB34): Small GTPase, involved in lysosome positioning, no clear lipid droplet annotation — No  
+P60604 (UBE2G2): Ubiquitin‑conjugating enzyme, no clear lipid droplet annotation — No  
+Q15738 (NSDHL): NAD(P)‑dependent sterol dehydrogenase, no clear lipid droplet annotation — No  
+P51148 (RAB5C): Small GTPase for early endosome trafficking, no clear lipid droplet annotation — No  
+Q96CS3 (FAF2): UBX domain protein, involved in ERAD; no clear lipid droplet annotation — No  
+P63261 (ACTG1): Actin gamma‑1, structural cytoskeletal protein, no lipid droplet annotation — No  
+P61026 (RAB10): Small GTPase for membrane trafficking, no clear lipid droplet annotation — No  
+Q9Y679 (AUP1): Lipid droplet‑regulating VLDL‑assembly factor, localizes to lipid droplets — Yes  
+P61106 (RAB14): Small GTPase for endosomal recycling, no clear lipid droplet annotation — No  
+Q15907 (RAB11B): Small GTPase for recycling endosomes, no clear lipid droplet annotation — No  
+Q92575 (UBXN4): UBX domain protein, involved in p97 complex, no clear lipid droplet annotation — No  
+Q6UXV4 (APOOL): Apolipoprotein L domain‑containing; limited annotation on lipid droplets — No  
+P31947 (SFN): 14‑3‑3 sigma adapter protein; no lipid droplet annotation — No  
+Q6UX53 (METTL7B): Methyltransferase like protein, no clear lipid droplet annotation — No  
+Q8NF37 (LPCAT1): Lysophosphatidylcholine acyl‑transferase 1, membrane enzyme but no clear LD annotation — No  
+Q8N6T3 (ARFGAP1): ARF GTPase‐activating protein for Golgi, no clear lipid droplet annotation — No  
+P48449 (LSS): Lanosterol synthase, in sterol biosynthesis; no clear lipid droplet annotation — No  
+Q03135 (CAV1): Caveolin‑1, membrane microdomain protein, some reports suggest LD roles but not strong UniProt LD annotation — No  
+Q06830 (PRDX1): Peroxiredoxin‑1 antioxidant enzyme, no lipid droplet annotation — No  
+Q9BRQ8 (AIFM2): Apoptosis inducing factor mitochondria associated 2; mitochondrial function, no LD annotation — No  
+Q8NBX0 (SCCPDH): Short‐chain dehydrogenase in lysine catabolism, no LD annotation — No  
+Q9H0U4 (RAB1B): Small GTPase ER–Golgi trafficking, no LD annotation — No  
+Q8TCD1 (C18orf32): Uncharacterized protein, no clear LD annotation — No  
+Q9BSW2 (CRACR2A): Calcium receptor protein, no LD annotation — No  
+P20339 (RAB5A): Small GTPase early endosome, no LD annotation — No  
+P61020 (RAB5B): Same family as RAB5A, no LD annotation — No  
+P20340 (RAB6A): Small GTPase Golgi, no LD annotation — No  
+P61586 (RHOA): Small GTPase cytoskeleton/membrane, no LD annotation — No  
+P56937 (HSD17B7): Hydroxysteroid 17‐beta‑dehydrogenase 7, sterol biosynthesis; no strong LD annotation — No  
+P07355 (ANXA2): Annexin A2, membrane localization, no clear LD annotation — No  
+P20337 (RAB3B): Small GTPase secretory vesicles, no LD annotation — No  
+Q8WTS1 (ABHD5): Also known as CGI‐58, lipolysis coactivator on lipid droplets — Yes  
+Q99640 (PKMYT1): Protein kinase membrane targeted, no LD annotation — No  
+Q9BQE3 (TUBA1C): Alpha tubulin, cytoskeleton protein, no LD annotation — No  
+Q6IQ22 (RAB12): Small GTPase, no LD annotation — No  
+P23528 (CFL1): Cofilin 1, actin regulator, no LD annotation — No  
+Q9UL25 (RAB21): Small GTPase, no LD annotation — No  
+Q709C8 (VPS13C): Vacuolar protein sorting, lipid transfer speculation but not strong UniProt LD annotation — No  
+Q86YS6 (RAB43): Small GTPase, no LD annotation — No  
+Q14534 (SQLE): Squalene epoxidase, sterol biosynthesis; no LD annotation — No  
+P24001 (IL32): Cytokine, no LD annotation — No  
+P01111 (NRAS): Small GTPase, oncogene, no LD annotation — No  
+P51153 (RAB13): Small GTPase, no LD annotation — No  
+Q8IZ81 (ELMOD2): ARF‐GAP domain protein, no LD annotation — No  
+Q8WVX9 (FAR1): Fatty acyl‐CoA reductase 1, membrane enzyme but no clear LD annotation — No  
+P63104 (YWHAZ): 14‑3‑3 zeta adapter protein, no LD annotation — No  
+Q96LJ7 (DHRS1): Dehydrogenase/reductase, no LD annotation — No  
+Q99536 (VAT1): Vesicle amine transport 1, no LD annotation — No  
+O94851 (MICAL2): Actin regulator monooxygenase, no LD annotation — No  
+O43264 (ZW10): Kinetochore/ER tethering protein, no LD annotation — No  
+P05141 (SLC25A5): Mitochondrial ADP/ATP carrier, no LD annotation — No  
+Q96B96 (TMEM159): Transmembrane protein 159, no clear LD annotation — No  
+Q96HE9 (PRR11): Proline rich protein 11, no LD annotation — No  
+P07437 (TUBB): Beta tubulin, cytoskeleton, no LD annotation — No  
+Q9NRG9 (AAAS): Nuclear pore complex protein, no LD annotation — No  
+Q86UL3 (GPAT4): Glycerol‐3‐phosphate acyltransferase 4 (ER/membrane lipid enzyme) — No  
+P10599 (TXN): Thioredoxin, antioxidant enzyme, no LD annotation — No  
+O95721 (SNAP29): SNARE protein for autophagy/endosome, no LD annotation — No  
+P20073 (ANXA7): Annexin A7, membrane protein, no LD annotation — No  
+P04083 (ANXA1): Annexin A1, membrane trafficking, no LD annotation — No  
+Q07812 (BAX): Apoptosis regulator in mitochondria, no LD annotation — No  
+Q9H8H3 (METTL7A): Methyltransferase‐like 7A, no LD annotation — No  
+Q3SXM5 (HSDL1): Hydroxysteroid dehydrogenase‐like 1, no LD annotation — No  
+P61006 (RAB8A): Small GTPase, no LD annotation — No  
+P04406 (GAPDH): Glyceraldehyde‑3‑phosphate dehydrogenase, glycolysis enzyme, no LD annotation — No  
+O60488 (ACSL4): Long‐chain acyl‑CoA synthetase 4, annotated to mitochondria/peroxisome not clearly LD — No  
+O95816 (BAG2): BCL2‑associated athanogene 2, chaperone‐related, no LD annotation — No  
+P51159 (RAB27A): Small GTPase secretory vesicles, no LD annotation — No  
+P30626 (SRI): Sorcin, calcium‑binding, no LD annotation — No  
+P48739 (PITPNB): Phosphatidylinositol transfer protein beta, membrane/lipid trafficking but not clearly LD — No  
+P18085 (ARF4): Small GTPase Golgi, no LD annotation — No  
+Q96E22 (NUS1): Nogo B receptor complex, ER/golgi lipid enzyme but no clear LD annotation — No  
+Q2TAZ0 (ATG2A): Autophagy protein, may associate with LDs but no clear UniProt LD annotation — No  
+Q9UNS2 (COPS3): COP9 signalosome subunit 3, no LD annotation — No  
+Q96L93 (KIF16B): Kinesin, no LD annotation — No  
+P40616 (ARL1): Small GTPase Golgi, no LD annotation — No  
+P04080 (CSTB): Cystatin B, protease inhibitor cytosol, no LD annotation — No  
+P62158 (CALM1): Calmodulin 1, calcium sensor, no LD annotation — No  
+P11142 (HSPA8): Heat shock protein 8, chaperone, no LD annotation — No  
+P08670 (VIM): Vimentin, intermediate filament, no LD annotation — No  
+P62750 (RPL23A): Ribosomal protein L23a, no LD annotation — No  
+O14949 (UQCRQ): Mitochondrial complex III subunit, no LD annotation — No  
+O60313 (OPA1): Mitochondrial dynamin‑related GTPase, no LD annotation — No  
+Q8TEY7 (USP33): Ubiquitin specific peptidase 33, no LD annotation — No  
+P55072 (VCP): Valosin containing protein, general proteostasis, no LD annotation — No  
+Q14847 (LASP1): LIM and SH3 protein 1, cytoskeleton/adhesion, no LD annotation — No  
+Q9H082 (RAB33B): Small GTPase, Golgi/ER, no LD annotation — No  
+Q13637 (RAB32): Small GTPase in mitochondria/fission, no LD annotation — No  
+Q96KA5 (CLPTM1L): Cisplatin‑resistance related, no LD annotation — No  
+Q92968 (PEX13): Peroxisome biogenesis factor, peroxisome not LD — No  
+P08238 (HSP90AB1): Heat‑shock 90, chaperone, no LD annotation — No  
+Q9UBC9 (SPRR3): Small proline‑rich protein, no LD annotation — No  
+Q9Y4P8 (WIPI2): Autophagy protein, no LD annotation — No  
+Q92609 (TBC1D5): Rab GAP for endosomes, no LD annotation — No  
+P84085 (ARF5): Small GTPase Golgi, no LD annotation — No  
+P27348 (YWHAQ): 14‑3‑3 theta, adapter, no LD annotation — No  
+Q8N0X7 (SPG20): Spastic paraplegia protein, LD association reported in literature but not strong UniProt annotation — No  
+P61626 (LYZ): Lysozyme, secreted, no LD annotation — No  
+Q8WUD1 (RAB2B): Small GTPase, no LD annotation — No  
+Q99608 (NDN): Nucleolar protein, no LD annotation — No  
+P15924 (DSP): Desmoplakin, cytoskeleton, no LD annotation — No  
+Q8IWE2 (FAM114A1): Uncharacterized, no LD annotation — No  
+Q92930 (RAB8B): Small GTPase, no LD annotation — No  
+P43358 (MAGEA4): Cancer/testis antigen, no LD annotation — No  
+P59190 (RAB15): Small GTPase, no LD annotation — No  
+Q8N128 (FAM177A1): Uncharacterized, no LD annotation — No  
+Q8WUH6 (TMEM263): Transmembrane protein, unknown function, no LD annotation — No  
+P14923 (JUP): Junction plakoglobin, cell–cell adhesion, no LD annotation — No  
+Q9Y6D0 (SELENOK): Selenoprotein K, ER/immune, no LD annotation — No  
+P62807 (HIST1H2B): Histone H2B, no LD annotation — No  
+Q8TC12 (RDH11): Retinol dehydrogenase 11, no LD annotation — No  
+P60953 (CDC42): Small GTPase cytoskeleton/membrane, no LD annotation — No  
+P84095 (RHOG): Small GTPase cytoskeleton, no LD annotation — No  
+Q13085 (ACACA): Acetyl‑CoA carboxylase alpha, lipid metabolism enzyme but no specific LD annotation — No  
+A2RRP1 (NBAS): Neuroblastoma‑amplified sequence, no LD annotation — No  
+P11233 (RALA): Small GTPase, no LD annotation — No  
+Q8WWC4 (MAIP1): Mitochondrial import protein, no LD annotation — No  
+Q8NDC0 (MAPK1IP1L): MAPK1 interacting protein, no LD annotation — No  
+Q86SQ9 (DHDDS): Dehydrodolichyl diphosphate synthase, no LD annotation — No  
+Q9UH92 (MLX): Max‑like protein X, transcription factor, no LD annotation — No  
+O95139 (NDUFB6): Mitochondrial complex I subunit, no LD annotation — No  
+Q9HBF4 (ZFYVE1): Lipid droplet binder (interacts via RAB18) but not in your list — (for reference)  
+Q9NXR1 (NDE1): Nuclear distribution E homolog 1, no LD annotation — No  
+Q9BSJ5 (C17orf80): Uncharacterized, no LD annotation — No  
+Q9UL15 (BAG5): Co‑chaperone, no LD annotation — No  
+P61224 (RAP1B): Small GTPase, no LD annotation — No  
+Q96BM9 (ARL8A): Small GTPase, no LD annotation — No  
+O15498 (YKT6): SNARE family, no LD annotation — No  
+P37802 (TAGLN2): Calponin‑like, cytoskeleton, no LD annotation — No  
+Q7Z2W4 (ZC3HAV1): Zinc finger antiviral protein, no LD annotation — No  
+P78527 (PRKDC): DNA repair kinase, no LD annotation — No  
+Q92522 (H1FX): Histone H1X, no LD annotation — No  
+Q53EU6 (GPAT3): Glycerol‑3‑phosphate acyltransferase 3, lipid enzyme but no clear LD annotation — No  
+Q15042 (RAB3GAP1): GTPase activator for RAB3, no LD annotation — No  
+P00338 (LDHA): Lactate dehydrogenase A, glycolysis enzyme, no LD annotation — No  
+Q9NST1 (PNPLA3): Patatin‑like phospholipase domain‑containing protein 3, evidence for LD association (should mark Yes)  
+P31944 (CASP14): Caspase 14, no LD annotation — No  
+Q9BUP3 (HTATIP2): Histone acetyltransferase interacting protein, no LD annotation — No  
+P04075 (ALDOA): Aldolase A, glycolysis enzyme, no LD annotation — No  
+Q9Y5L2 (HILPDA): Hypoxia‑inducible lipid droplet‐associated protein — Yes  
+Q99878 (HIST1H2AJ): Histone H2A.J, no LD annotation — No  
